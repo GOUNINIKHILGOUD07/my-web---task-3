@@ -1,0 +1,313 @@
+/* ---------- Base styles ---------- */
+:root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  /* butter yellow theme */
+  --primary: hwb(145 11% 24%);        /* main butter yellow */
+  --primary-light: #fef3c7;  /* very soft yellow */
+  --bg: #fffbeb;             /* page background */
+  --card-bg: #ffffff;
+  --text-main: #111827;
+  --muted: #6b7280;
+  --shadow-soft: 0 10px 25px rgba(247, 251, 36, 0.18);
+  --radius-lg: 16px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text-main);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3rem;
+}
+
+/* ---------- Header ---------- */
+header {
+  background: linear-gradient(120deg, #15fa8f, #26a10d);
+  color: #c05107;
+  padding: 1.25rem 0;
+  box-shadow: var(--shadow-soft);
+}
+
+.header-inner {
+  max-width: 110px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.title-block h1 {
+  font-size: 1.55rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.title-block p {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* ---------- Hero section ---------- */
+.hero {
+  margin-top: 1.75rem;
+  margin-bottom: 2rem;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.hero-main {
+  padding: 1.5rem;
+  border-radius: var(--radius-lg);
+  background: radial-gradient(circle at top left, #6cce71, #0dd45a);
+  box-shadow: var(--shadow-soft);
+}
+
+.hero-main h2 {
+  font-size: 1.3rem;
+  margin-bottom: 0.6rem;
+}
+
+.hero-main p {
+  font-size: 0.95rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.9rem;
+}
+
+.hero-tags span {
+  font-size: 0.75rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid rgba(21, 175, 29, 0.6);
+  background: rgba(255, 251, 235, 0.9);
+}
+
+.hero-side {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.mini-card {
+  background: var(--card-bg);
+  border-radius: var(--radius-lg);
+  padding: 0.85rem 1rem;
+  box-shadow: 0 4px 10px rgba(148, 163, 184, 0.25);
+  border: 1px solid#27f87e;
+  font-size: 0.85rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mini-card strong {
+  font-size: 0.9rem;
+}
+
+.mini-card span {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+/* ---------- Generic card layout ---------- */
+.grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.card {
+  background: var(--card-bg);
+  border-radius: var(--radius-lg);
+  padding: 1.3rem 1.25rem 1.4rem;
+  box-shadow: 0 6px 18px rgba(148, 163, 184, 0.25);
+  border: 1px solid #27f87e;
+}
+
+.card h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.4rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.card small {
+  display: block;
+  color: var(--muted);
+  margin-bottom: 0.8rem;
+  font-size: 0.8rem;
+}
+
+.pill {
+  font-size: 0.7rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  background: var(--primary-light);
+  color: #92400e;
+}
+
+/* ---------- Quiz styles ---------- */
+.question {
+  margin-bottom: 0.9rem;
+  padding: 0.7rem 0.8rem;
+  border-radius: 12px;
+  background: #fffbeb;
+  border: 1px dashed #0da020;
+}
+
+.question p {
+  margin-bottom: 0.4rem;
+  font-size: 0.93rem;
+}
+
+.options label {
+  display: block;
+  font-size: 0.9rem;
+  margin-bottom: 0.25rem;
+  cursor: pointer;
+}
+
+.options input {
+  margin-right: 0.35rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.45rem 0.95rem;
+  border-radius: 999px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-top: 0.4rem;
+  transition: transform 0.1s ease, box-shadow 0.1s ease, background 0.15s ease;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #78350f;
+  box-shadow: 0 8px 18px rgba(202, 138, 4, 0.45);
+}
+
+.btn-secondary {
+  background: #e5e7eb;
+  color: #111827;
+  box-shadow: 0 4px 10px rgba(148, 163, 184, 0.5);
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+.result {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* ---------- API section ---------- */
+.api-box {
+  margin-top: 0.3rem;
+  padding: 0.9rem 1rem;
+  border-radius: 12px;
+  background: #fffbeb;
+  border: 1px dashed #11a743;
+  min-height: 72px;
+  font-size: 0.93rem;
+  display: flex;
+  align-items: center;
+}
+
+.api-status {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-top: 0.35rem;
+}
+.card{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+
+/* ---------- Carousel ---------- */
+.carousel {
+  margin-top: 0.3rem;
+  display: grid;
+  gap: 0.7rem;
+}
+
+.carousel img {
+  width: 100%;
+  border-radius: 14px;
+  max-height: 220px;
+  object-fit: cover;
+}
+
+.carousel-controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  margin-top: auto;
+  padding: 1rem 1.25rem 1.6rem;
+  font-size: 0.75rem;
+  color: #9ca3af;
+  text-align: center;
+}
+
+/* ---------- Media queries ---------- */
+@media (min-width: 640px) {
+  .hero {
+    grid-template-columns: 2fr 1.3fr;
+    align-items: stretch;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-main {
+    padding: 1.8rem 1.6rem;
+  }
+
+  .card {
+    padding: 1.4rem 1.4rem 1.5rem;
+  }
+
+  .title-block h1 {
+    font-size: 1.7rem;
+  }
+}

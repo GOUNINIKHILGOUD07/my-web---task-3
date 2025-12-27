@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Advanced Styling and JavaScript </title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="header-inner">
+      <div class="title-block">
+        <h1>Advanced Styling & JavaScript</h1>
+        <p> Responsive page, Basic Quiz & Motivation Generator</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="wrapper">
+    <section class="hero">
+      <div class="hero-main">
+        <h2>Objective</h2>
+        <p>
+          Used modern CSS and JavaScript for building one small
+          responsive page. This includes a basic coding quiz, an
+          image carousel, and a random motivational quote generator.
+        </p>
+      </div>
+
+      <div class="hero-side">
+        <div class="mini-card">
+          <strong>Step 1</strong><br />
+          <span>Applied responsive design using CSS media queries.</span>
+        </div>
+
+        <div class="mini-card">
+          <strong>Step 2</strong><br />
+          <span>Built a basic coding quiz & an image carousel.</span>
+        </div>
+
+        <div class="mini-card">
+          <strong>Step 3</strong><br />
+          <span>Fetched random motivation using a public API.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- GRID SECTION -->
+    <section class="grid">
+
+      <!-- QUIZ CARD -->
+      <article class="card">
+        <h3>Basic Quiz <span class="pill">Interactive</span></h3>
+        <small>Answer very simple coding questions.</small>
+
+        <form id="quiz-form">
+
+          <div class="question">
+            <p>1.Which language is used to structure a webpage?</p>
+            <div class="options">
+              <label><input type="radio" name="q1" value="a" /> ; (HTML)</label>
+              <label><input type="radio" name="q1" value="b" /> : (CSS)</label>
+              <label><input type="radio" name="q1" value="c" /> , (JavaScript)</label>
+            </div>
+          </div>
+
+          <div class="question">
+            <p>2.CSS is mainly used for?</p>
+            <div class="options">
+              <label><input type="radio" name="q2" value="a" /> Running backend</label>
+              <label><input type="radio" name="q2" value="b" /> Styling webpages</label>
+              <label><input type="radio" name="q2" value="c" /> Storing data</label>
+            </div>
+          </div>
+
+          <div class="question">
+            <p>3.JavaScript runs in?</p>
+            <div class="options">
+              <label><input type="radio" name="q3" value="a" /> Browser</label>
+              <label><input type="radio" name="q3" value="b" /> Database</label>
+              <label><input type="radio" name="q3" value="c" /> Operating System</label>
+            </div>
+          </div>
+          <div class="question">
+            <p>4.CSS stands for</p>
+            <div class="options">
+              <label><input type="radio" name="q4" value="a" /> ; Cascading Style Sheets</label>
+              <label><input type="radio" name="q4" value="b" /> : Computer Style Sheets</label>
+              <label><input type="radio" name="q4" value="c" /> , Code Styling Sheet</label>
+            </div>
+          </div>
+
+
+
+          <button type="button" class="btn btn-primary" id="submit-quiz">Submit Quiz</button>
+          <button type="button" class="btn btn-secondary" id="reset-quiz">Reset</button>
+
+          <p class="result" id="quiz-result"></p>
+        </form>
+      </article>
+
+      <!-- API CARD -->
+      <article class="card">
+        <h3>Random Motivation Generator <span class="pill">API Fetch</span></h3>
+        <small>Click to get a short motivational line</small>
+
+        <div class="api-box" id="motivation-text">
+          Click the button to get motivation
+        </div>
+
+        <button class="btn btn-primary" id="get-motivation">Get Motivation</button>
+        <p class="api-status" id="api-status"></p>
+      </article>
+
+      <!-- CAROUSEL CARD -->
+      <article class="card">
+        <h3>Image Carousel <span class="pill">JavaScript</span></h3>
+
+        <div class="carousel">
+          <img id="carousel-image" src="" alt="Carousel image" />
+          <div class="carousel-controls">
+            <button class="btn btn-secondary" id="prev-image">Previous</button>
+            <button class="btn btn-primary" id="next-image">Next</button>
+          </div>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <footer>
+    Built with HTML, CSS & JavaScript – Advanced Styling & JavaScript
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
